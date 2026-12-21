@@ -58,3 +58,4 @@ if query :
     # st.chat_message("ai").markdown(answer)
     # st.session_state.history.append({"role":"ai","content":answer})
     # python
+    # rag
